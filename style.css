@@ -1,0 +1,162 @@
+/* ============================================================
+   style.css - Meine Reiseseite
+   Vincent Mundt, TQ3, 14.08.2026
+   ============================================================ */
+
+/* --- Grundeinstellungen ------------------------------------ */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #1c2530;
+    background-color: #f4f6f8;
+}
+
+/* --- Kopfbereich ------------------------------------------- */
+
+header {
+    background-color: #003a8c;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 8px 0;
+    font-size: 2.2rem;
+}
+
+.untertitel {
+    margin: 0 0 20px 0;
+    font-size: 1.1rem;
+    color: #cfe0ff;
+}
+
+/* --- Navigationsmenü -------------------------------------- */
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+nav a {
+    display: block;
+    padding: 12px 18px;
+    color: white;
+    text-decoration: none;
+    background-color: #0052cc;
+    border-radius: 8px;
+}
+
+nav a:hover {
+    background-color: #0040a0;
+}
+
+/* --- Inhaltsbereiche --------------------------------------- */
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border: 1px solid #dde3ea;
+}
+
+section h2 {
+    margin-top: 0;
+    color: #003a8c;
+    border-bottom: 3px solid #0052cc;
+    padding-bottom: 8px;
+}
+
+/* --- Bilder responsiv -------------------------------------- */
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.bildunterschrift {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #5a6875;
+}
+
+code {
+    background-color: #eef1f5;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/* --- Fußbereich ------------------------------------------- */
+
+footer {
+    background-color: #1c2530;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* ============================================================
+   Media-Query: Bildschirme bis 600 Pixel Breite
+   Das Menü wird untereinander und kleiner dargestellt.
+   ============================================================ */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 20px 12px;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .untertitel {
+        font-size: 0.95rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    nav a {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+        text-align: center;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+}
